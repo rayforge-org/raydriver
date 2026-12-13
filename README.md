@@ -1,7 +1,7 @@
 # raydriver
 
 > **Legacy repository.** raydriver has been merged into
-> [raygeo](https://github.com/barebaric/raygeo) and is no longer
+> [raygeo](https://github.com/rayforge-org/raygeo) and is no longer
 > maintained. The drivers live under `raygeo.driver`, the encoders
 > under `raygeo.ops.convert`, and the `raydriver` console script is
 > still provided by `raygeo`.
@@ -41,7 +41,7 @@ paths, service names, `_raydriver._tcp`, `_raydriver_protocol` and
 The rest of this README describes the final standalone release and is
 kept for historical reference.
 
-Rust-native machine drivers for [Rayforge](https://github.com/barebaric/rayforge),
+Rust-native machine drivers for [Rayforge](https://github.com/rayforge-org/rayforge),
 exposed to Python via PyO3.
 
 Currently this provides a full port of Rayforge's advanced GRBL
@@ -216,7 +216,7 @@ the real sockets and assert on the outcomes.
 Releasing mirrors the Raygeo flow:
 
 1. Configure a PyPI *trusted publisher* for this repository once
-   (owner `barebaric`, repo `raydriver`, workflow `release.yml`,
+   (owner `rayforge-org`, repo `raydriver`, workflow `release.yml`,
    environment `pypi`).
 2. `gh release create v0.1.0 --title "v0.1.0" --generate-notes`
 
